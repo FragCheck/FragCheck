@@ -16,6 +16,7 @@ Collaborative project between JoeRenDev & Kaan-Dilmen.
 - Login functionality.
 - Player data exports.
 - Security hardening.
+- Docker Containerisation.
 - AI-powered performance analysis.
 - AI-powered playstyle improvement suggestions.
 - AI-powered realtime match analysis.
